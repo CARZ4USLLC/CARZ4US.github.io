@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The CARZ4US Way</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // The site links PDFs as /pdfs/<file>.pdf; the files live at the site root.
+  (function () {
+    var p = location.pathname;
+    if (p.indexOf("/pdfs/") === 0) {
+      location.replace(p.slice(5) + location.search + location.hash);
+    }
+  })();
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#0c342a;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#2ee37a}</style>
+</head>
+<body>
+<p>Page not found. <a href="/">Go to The CARZ4US Way</a></p>
+</body>
+</html>
