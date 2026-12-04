@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /
+---
+{%- capture old -%}{% include_relative index.html %}{%- endcapture -%}
+{{ old | replace_first: "<title>The CARZ4US Way</title>", "<title>The CARZ4US Way · Complete Playbook</title>" | replace_first: "</head>", '<link rel="stylesheet" href="site.css"></head>' | replace_first: "<script>/* CARZ4US Way — application core", '<script src="site.js"></script><script>/* CARZ4US Way — application core' }}
