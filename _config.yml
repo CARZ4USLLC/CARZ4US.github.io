@@ -1,1 +1,2 @@
+# index.html is the base page; home.html publishes it with site.css, terms.js and site.js added.
 exclude: [index.html]
